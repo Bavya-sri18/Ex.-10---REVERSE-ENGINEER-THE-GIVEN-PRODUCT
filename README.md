@@ -32,6 +32,8 @@
 
 ## Input:
 
+<img width="792" height="768" alt="image" src="https://github.com/user-attachments/assets/b557225a-7b7b-4e70-a7fa-2e2d9a74c352" />
+
 ### Output:
 
 <img width="855" height="567" alt="image" src="https://github.com/user-attachments/assets/c40cb9e2-5194-4962-9650-fbbc477c4157" />
